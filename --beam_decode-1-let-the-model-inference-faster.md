@@ -1,0 +1,1 @@
+--beam_decode 1 let the model inference faster
